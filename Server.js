@@ -12,7 +12,7 @@ const PORT = process.env.PORT || 3000
 
 
 // Just a starting default get route
-app.get("/", (req, res)=> res.send("Hellow sir !! How can I help you...."))
+app.get("/", (req, res)=> res.send("Hi! Welcome to Anindya's Hotel. How can I help you...."))
 
 
 // Import the router files
