@@ -1,7 +1,9 @@
-const express = require("express");
-const app = express();
-const db = require('./dataBase')
 require("dotenv").config()
+
+const express = require("express");
+const db = require('./dataBase')
+
+const app = express();
 
 const bodyParser = require('body-parser');
 app.use(bodyParser.json());  // Parses the input data into json format

@@ -1,7 +1,9 @@
 const mongoose = require('mongoose')
 
-const mongoURL = (process.env.NODE_ENV=="production") ?
+const mongoURL = (process.env.NODE_ENV=="production") ? 
 process.env.MONGO_ATLAS_URL : process.env.MONGO_LOCAL_URL
+
+console.log(`Mongo URL is ${mongoURL}`)
 
 mongoose.connect(mongoURL) // Connectin mongoose with database
 
