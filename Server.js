@@ -1,9 +1,12 @@
 const express = require("express");
 const app = express();
 const db = require('./dataBase')
+require("dotenv").config()
 
 const bodyParser = require('body-parser');
 app.use(bodyParser.json());  // Parses the input data into json format
+
+const PORT = process.env.PORT || 3000
 
 
 // Just a starting default get route
@@ -20,6 +23,6 @@ app.use("/menu", menuRoutes)
 
 
 // Setting the port where the server will run
-app.listen(3000, console.log("Server is running at port 3000..."));
+app.listen(PORT, console.log("Server is running at port 3000..."));
 
 
